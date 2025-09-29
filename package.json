@@ -1,0 +1,15 @@
+{
+  "name": "icon-generator",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "fantasticon"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "fantasticon": "^3.0.0"
+  }
+}

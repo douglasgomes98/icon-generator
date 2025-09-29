@@ -1,0 +1,409 @@
+@font-face {
+    font-family: "icons";
+    src: url("./icons.eot?b438790915706b8f41773bd7cb8bd171#iefix") format("embedded-opentype"),
+url("./icons.woff?b438790915706b8f41773bd7cb8bd171") format("woff"),
+url("./icons.woff2?b438790915706b8f41773bd7cb8bd171") format("woff2"),
+url("./icons.ttf?b438790915706b8f41773bd7cb8bd171") format("truetype");
+}
+
+i[class^="icon-"]:before, i[class*=" icon-"]:before {
+    font-family: icons !important;
+    font-style: normal;
+    font-weight: normal !important;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-checkbox-indeterminate-8:before {
+    content: "\f101";
+}
+.icon-checkbox-indeterminate-7:before {
+    content: "\f102";
+}
+.icon-checkbox-indeterminate-6:before {
+    content: "\f103";
+}
+.icon-checkbox-indeterminate-5:before {
+    content: "\f104";
+}
+.icon-checkbox-indeterminate-4:before {
+    content: "\f105";
+}
+.icon-checkbox-indeterminate-3:before {
+    content: "\f106";
+}
+.icon-checkbox-indeterminate-2:before {
+    content: "\f107";
+}
+.icon-checkbox-indeterminate-1:before {
+    content: "\f108";
+}
+.icon-checkbox-indeterminate-0:before {
+    content: "\f109";
+}
+.icon-ag-whats-new:before {
+    content: "\f10a";
+}
+.icon-ag-wc:before {
+    content: "\f10b";
+}
+.icon-ag-warning:before {
+    content: "\f10c";
+}
+.icon-ag-unspecified-baggage:before {
+    content: "\f10d";
+}
+.icon-ag-tsa:before {
+    content: "\f10e";
+}
+.icon-ag-trash:before {
+    content: "\f10f";
+}
+.icon-ag-to:before {
+    content: "\f110";
+}
+.icon-ag-time:before {
+    content: "\f111";
+}
+.icon-ag-tablet-device:before {
+    content: "\f112";
+}
+.icon-ag-star:before {
+    content: "\f113";
+}
+.icon-ag-stairs:before {
+    content: "\f114";
+}
+.icon-ag-special-cash:before {
+    content: "\f115";
+}
+.icon-ag-special-cash-exit:before {
+    content: "\f116";
+}
+.icon-ag-special-cash-entry:before {
+    content: "\f117";
+}
+.icon-ag-source:before {
+    content: "\f118";
+}
+.icon-ag-sort:before {
+    content: "\f119";
+}
+.icon-ag-share:before {
+    content: "\f11a";
+}
+.icon-ag-send-email:before {
+    content: "\f11b";
+}
+.icon-ag-select-avatar:before {
+    content: "\f11c";
+}
+.icon-ag-seat:before {
+    content: "\f11d";
+}
+.icon-ag-search:before {
+    content: "\f11e";
+}
+.icon-ag-search-module:before {
+    content: "\f11f";
+}
+.icon-ag-reprice:before {
+    content: "\f120";
+}
+.icon-ag-reprice-with-lowest-fare:before {
+    content: "\f121";
+}
+.icon-ag-reorder:before {
+    content: "\f122";
+}
+.icon-ag-reissue-new-loc:before {
+    content: "\f123";
+}
+.icon-ag-refundable:before {
+    content: "\f124";
+}
+.icon-ag-radio-disabled:before {
+    content: "\f125";
+}
+.icon-ag-radio-confirmed:before {
+    content: "\f126";
+}
+.icon-ag-radio-checked:before {
+    content: "\f127";
+}
+.icon-ag-quote:before {
+    content: "\f128";
+}
+.icon-ag-profile:before {
+    content: "\f129";
+}
+.icon-ag-private-fare:before {
+    content: "\f12a";
+}
+.icon-ag-priority-boarding:before {
+    content: "\f12b";
+}
+.icon-ag-price-restrictions:before {
+    content: "\f12c";
+}
+.icon-ag-pix:before {
+    content: "\f12d";
+}
+.icon-ag-photo:before {
+    content: "\f12e";
+}
+.icon-ag-pencil:before {
+    content: "\f12f";
+}
+.icon-ag-payment:before {
+    content: "\f130";
+}
+.icon-ag-payment-exit:before {
+    content: "\f131";
+}
+.icon-ag-payment-entry:before {
+    content: "\f132";
+}
+.icon-ag-payment-combo:before {
+    content: "\f133";
+}
+.icon-ag-passengers:before {
+    content: "\f134";
+}
+.icon-ag-panorama:before {
+    content: "\f135";
+}
+.icon-ag-offer-slice:before {
+    content: "\f136";
+}
+.icon-ag-notifications:before {
+    content: "\f137";
+}
+.icon-ag-no-seat:before {
+    content: "\f138";
+}
+.icon-ag-no-refundable:before {
+    content: "\f139";
+}
+.icon-ag-no-priority-boarding:before {
+    content: "\f13a";
+}
+.icon-ag-no-miles-program:before {
+    content: "\f13b";
+}
+.icon-ag-no-changeable:before {
+    content: "\f13c";
+}
+.icon-ag-no-booking:before {
+    content: "\f13d";
+}
+.icon-ag-no-baggage:before {
+    content: "\f13e";
+}
+.icon-ag-no-agency:before {
+    content: "\f13f";
+}
+.icon-ag-multiply-credit-card:before {
+    content: "\f140";
+}
+.icon-ag-money:before {
+    content: "\f141";
+}
+.icon-ag-money-two:before {
+    content: "\f142";
+}
+.icon-ag-mobile-device:before {
+    content: "\f143";
+}
+.icon-ag-miles-program:before {
+    content: "\f144";
+}
+.icon-ag-menu:before {
+    content: "\f145";
+}
+.icon-ag-markup:before {
+    content: "\f146";
+}
+.icon-ag-mail:before {
+    content: "\f147";
+}
+.icon-ag-logout:before {
+    content: "\f148";
+}
+.icon-ag-lightning:before {
+    content: "\f149";
+}
+.icon-ag-info:before {
+    content: "\f14a";
+}
+.icon-ag-image:before {
+    content: "\f14b";
+}
+.icon-ag-home:before {
+    content: "\f14c";
+}
+.icon-ag-hand-baggage:before {
+    content: "\f14d";
+}
+.icon-ag-galley:before {
+    content: "\f14e";
+}
+.icon-ag-from-to:before {
+    content: "\f14f";
+}
+.icon-ag-frequent-flyer:before {
+    content: "\f150";
+}
+.icon-ag-flights:before {
+    content: "\f151";
+}
+.icon-ag-filter:before {
+    content: "\f152";
+}
+.icon-ag-eye:before {
+    content: "\f153";
+}
+.icon-ag-eye-invisible:before {
+    content: "\f154";
+}
+.icon-ag-external-link:before {
+    content: "\f155";
+}
+.icon-ag-exit:before {
+    content: "\f156";
+}
+.icon-ag-enable:before {
+    content: "\f157";
+}
+.icon-ag-edit-profile:before {
+    content: "\f158";
+}
+.icon-ag-duplicate:before {
+    content: "\f159";
+}
+.icon-ag-drag:before {
+    content: "\f15a";
+}
+.icon-ag-dots:before {
+    content: "\f15b";
+}
+.icon-ag-documents-download:before {
+    content: "\f15c";
+}
+.icon-ag-doc-check:before {
+    content: "\f15d";
+}
+.icon-ag-disable:before {
+    content: "\f15e";
+}
+.icon-ag-desktop-device:before {
+    content: "\f15f";
+}
+.icon-ag-departure:before {
+    content: "\f160";
+}
+.icon-ag-credit-card:before {
+    content: "\f161";
+}
+.icon-ag-credit-card-exit:before {
+    content: "\f162";
+}
+.icon-ag-credit-card-entry:before {
+    content: "\f163";
+}
+.icon-ag-counter-more:before {
+    content: "\f164";
+}
+.icon-ag-counter-less:before {
+    content: "\f165";
+}
+.icon-ag-copy:before {
+    content: "\f166";
+}
+.icon-ag-connection:before {
+    content: "\f167";
+}
+.icon-ag-company:before {
+    content: "\f168";
+}
+.icon-ag-commission:before {
+    content: "\f169";
+}
+.icon-ag-close:before {
+    content: "\f16a";
+}
+.icon-ag-close-two:before {
+    content: "\f16b";
+}
+.icon-ag-close-circle:before {
+    content: "\f16c";
+}
+.icon-ag-checkbox-disabled:before {
+    content: "\f16d";
+}
+.icon-ag-checkbox-checked:before {
+    content: "\f16e";
+}
+.icon-ag-check:before {
+    content: "\f16f";
+}
+.icon-ag-changeable:before {
+    content: "\f170";
+}
+.icon-ag-change-password:before {
+    content: "\f171";
+}
+.icon-ag-calendar:before {
+    content: "\f172";
+}
+.icon-ag-calendar-two:before {
+    content: "\f173";
+}
+.icon-ag-cabin:before {
+    content: "\f174";
+}
+.icon-ag-branch:before {
+    content: "\f175";
+}
+.icon-ag-bookings:before {
+    content: "\f176";
+}
+.icon-ag-baggage:before {
+    content: "\f177";
+}
+.icon-ag-baggage-32kg:before {
+    content: "\f178";
+}
+.icon-ag-baggage-23kg:before {
+    content: "\f179";
+}
+.icon-ag-arrow-up:before {
+    content: "\f17a";
+}
+.icon-ag-arrow-right:before {
+    content: "\f17b";
+}
+.icon-ag-arrow-left:before {
+    content: "\f17c";
+}
+.icon-ag-arrow-down:before {
+    content: "\f17d";
+}
+.icon-ag-arrival:before {
+    content: "\f17e";
+}
+.icon-ag-airline-commissions:before {
+    content: "\f17f";
+}
+.icon-ag-agency:before {
+    content: "\f180";
+}
+.icon-ag-agency-settings:before {
+    content: "\f181";
+}
+.icon-ag-add:before {
+    content: "\f182";
+}

@@ -1,0 +1,544 @@
+$icons-font: "icons";
+
+@font-face {
+    font-family: $icons-font;
+    src: url("./icons.eot?b438790915706b8f41773bd7cb8bd171#iefix") format("embedded-opentype"),
+url("./icons.woff?b438790915706b8f41773bd7cb8bd171") format("woff"),
+url("./icons.woff2?b438790915706b8f41773bd7cb8bd171") format("woff2"),
+url("./icons.ttf?b438790915706b8f41773bd7cb8bd171") format("truetype");
+}
+
+i[class^="icon-"]:before, i[class*=" icon-"]:before {
+    font-family: icons !important;
+    font-style: normal;
+    font-weight: normal !important;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+$icons-map: (
+    "checkbox-indeterminate-8": "\f101",
+    "checkbox-indeterminate-7": "\f102",
+    "checkbox-indeterminate-6": "\f103",
+    "checkbox-indeterminate-5": "\f104",
+    "checkbox-indeterminate-4": "\f105",
+    "checkbox-indeterminate-3": "\f106",
+    "checkbox-indeterminate-2": "\f107",
+    "checkbox-indeterminate-1": "\f108",
+    "checkbox-indeterminate-0": "\f109",
+    "ag-whats-new": "\f10a",
+    "ag-wc": "\f10b",
+    "ag-warning": "\f10c",
+    "ag-unspecified-baggage": "\f10d",
+    "ag-tsa": "\f10e",
+    "ag-trash": "\f10f",
+    "ag-to": "\f110",
+    "ag-time": "\f111",
+    "ag-tablet-device": "\f112",
+    "ag-star": "\f113",
+    "ag-stairs": "\f114",
+    "ag-special-cash": "\f115",
+    "ag-special-cash-exit": "\f116",
+    "ag-special-cash-entry": "\f117",
+    "ag-source": "\f118",
+    "ag-sort": "\f119",
+    "ag-share": "\f11a",
+    "ag-send-email": "\f11b",
+    "ag-select-avatar": "\f11c",
+    "ag-seat": "\f11d",
+    "ag-search": "\f11e",
+    "ag-search-module": "\f11f",
+    "ag-reprice": "\f120",
+    "ag-reprice-with-lowest-fare": "\f121",
+    "ag-reorder": "\f122",
+    "ag-reissue-new-loc": "\f123",
+    "ag-refundable": "\f124",
+    "ag-radio-disabled": "\f125",
+    "ag-radio-confirmed": "\f126",
+    "ag-radio-checked": "\f127",
+    "ag-quote": "\f128",
+    "ag-profile": "\f129",
+    "ag-private-fare": "\f12a",
+    "ag-priority-boarding": "\f12b",
+    "ag-price-restrictions": "\f12c",
+    "ag-pix": "\f12d",
+    "ag-photo": "\f12e",
+    "ag-pencil": "\f12f",
+    "ag-payment": "\f130",
+    "ag-payment-exit": "\f131",
+    "ag-payment-entry": "\f132",
+    "ag-payment-combo": "\f133",
+    "ag-passengers": "\f134",
+    "ag-panorama": "\f135",
+    "ag-offer-slice": "\f136",
+    "ag-notifications": "\f137",
+    "ag-no-seat": "\f138",
+    "ag-no-refundable": "\f139",
+    "ag-no-priority-boarding": "\f13a",
+    "ag-no-miles-program": "\f13b",
+    "ag-no-changeable": "\f13c",
+    "ag-no-booking": "\f13d",
+    "ag-no-baggage": "\f13e",
+    "ag-no-agency": "\f13f",
+    "ag-multiply-credit-card": "\f140",
+    "ag-money": "\f141",
+    "ag-money-two": "\f142",
+    "ag-mobile-device": "\f143",
+    "ag-miles-program": "\f144",
+    "ag-menu": "\f145",
+    "ag-markup": "\f146",
+    "ag-mail": "\f147",
+    "ag-logout": "\f148",
+    "ag-lightning": "\f149",
+    "ag-info": "\f14a",
+    "ag-image": "\f14b",
+    "ag-home": "\f14c",
+    "ag-hand-baggage": "\f14d",
+    "ag-galley": "\f14e",
+    "ag-from-to": "\f14f",
+    "ag-frequent-flyer": "\f150",
+    "ag-flights": "\f151",
+    "ag-filter": "\f152",
+    "ag-eye": "\f153",
+    "ag-eye-invisible": "\f154",
+    "ag-external-link": "\f155",
+    "ag-exit": "\f156",
+    "ag-enable": "\f157",
+    "ag-edit-profile": "\f158",
+    "ag-duplicate": "\f159",
+    "ag-drag": "\f15a",
+    "ag-dots": "\f15b",
+    "ag-documents-download": "\f15c",
+    "ag-doc-check": "\f15d",
+    "ag-disable": "\f15e",
+    "ag-desktop-device": "\f15f",
+    "ag-departure": "\f160",
+    "ag-credit-card": "\f161",
+    "ag-credit-card-exit": "\f162",
+    "ag-credit-card-entry": "\f163",
+    "ag-counter-more": "\f164",
+    "ag-counter-less": "\f165",
+    "ag-copy": "\f166",
+    "ag-connection": "\f167",
+    "ag-company": "\f168",
+    "ag-commission": "\f169",
+    "ag-close": "\f16a",
+    "ag-close-two": "\f16b",
+    "ag-close-circle": "\f16c",
+    "ag-checkbox-disabled": "\f16d",
+    "ag-checkbox-checked": "\f16e",
+    "ag-check": "\f16f",
+    "ag-changeable": "\f170",
+    "ag-change-password": "\f171",
+    "ag-calendar": "\f172",
+    "ag-calendar-two": "\f173",
+    "ag-cabin": "\f174",
+    "ag-branch": "\f175",
+    "ag-bookings": "\f176",
+    "ag-baggage": "\f177",
+    "ag-baggage-32kg": "\f178",
+    "ag-baggage-23kg": "\f179",
+    "ag-arrow-up": "\f17a",
+    "ag-arrow-right": "\f17b",
+    "ag-arrow-left": "\f17c",
+    "ag-arrow-down": "\f17d",
+    "ag-arrival": "\f17e",
+    "ag-airline-commissions": "\f17f",
+    "ag-agency": "\f180",
+    "ag-agency-settings": "\f181",
+    "ag-add": "\f182",
+);
+
+.icon-checkbox-indeterminate-8:before {
+    content: map-get($icons-map, "checkbox-indeterminate-8");
+}
+.icon-checkbox-indeterminate-7:before {
+    content: map-get($icons-map, "checkbox-indeterminate-7");
+}
+.icon-checkbox-indeterminate-6:before {
+    content: map-get($icons-map, "checkbox-indeterminate-6");
+}
+.icon-checkbox-indeterminate-5:before {
+    content: map-get($icons-map, "checkbox-indeterminate-5");
+}
+.icon-checkbox-indeterminate-4:before {
+    content: map-get($icons-map, "checkbox-indeterminate-4");
+}
+.icon-checkbox-indeterminate-3:before {
+    content: map-get($icons-map, "checkbox-indeterminate-3");
+}
+.icon-checkbox-indeterminate-2:before {
+    content: map-get($icons-map, "checkbox-indeterminate-2");
+}
+.icon-checkbox-indeterminate-1:before {
+    content: map-get($icons-map, "checkbox-indeterminate-1");
+}
+.icon-checkbox-indeterminate-0:before {
+    content: map-get($icons-map, "checkbox-indeterminate-0");
+}
+.icon-ag-whats-new:before {
+    content: map-get($icons-map, "ag-whats-new");
+}
+.icon-ag-wc:before {
+    content: map-get($icons-map, "ag-wc");
+}
+.icon-ag-warning:before {
+    content: map-get($icons-map, "ag-warning");
+}
+.icon-ag-unspecified-baggage:before {
+    content: map-get($icons-map, "ag-unspecified-baggage");
+}
+.icon-ag-tsa:before {
+    content: map-get($icons-map, "ag-tsa");
+}
+.icon-ag-trash:before {
+    content: map-get($icons-map, "ag-trash");
+}
+.icon-ag-to:before {
+    content: map-get($icons-map, "ag-to");
+}
+.icon-ag-time:before {
+    content: map-get($icons-map, "ag-time");
+}
+.icon-ag-tablet-device:before {
+    content: map-get($icons-map, "ag-tablet-device");
+}
+.icon-ag-star:before {
+    content: map-get($icons-map, "ag-star");
+}
+.icon-ag-stairs:before {
+    content: map-get($icons-map, "ag-stairs");
+}
+.icon-ag-special-cash:before {
+    content: map-get($icons-map, "ag-special-cash");
+}
+.icon-ag-special-cash-exit:before {
+    content: map-get($icons-map, "ag-special-cash-exit");
+}
+.icon-ag-special-cash-entry:before {
+    content: map-get($icons-map, "ag-special-cash-entry");
+}
+.icon-ag-source:before {
+    content: map-get($icons-map, "ag-source");
+}
+.icon-ag-sort:before {
+    content: map-get($icons-map, "ag-sort");
+}
+.icon-ag-share:before {
+    content: map-get($icons-map, "ag-share");
+}
+.icon-ag-send-email:before {
+    content: map-get($icons-map, "ag-send-email");
+}
+.icon-ag-select-avatar:before {
+    content: map-get($icons-map, "ag-select-avatar");
+}
+.icon-ag-seat:before {
+    content: map-get($icons-map, "ag-seat");
+}
+.icon-ag-search:before {
+    content: map-get($icons-map, "ag-search");
+}
+.icon-ag-search-module:before {
+    content: map-get($icons-map, "ag-search-module");
+}
+.icon-ag-reprice:before {
+    content: map-get($icons-map, "ag-reprice");
+}
+.icon-ag-reprice-with-lowest-fare:before {
+    content: map-get($icons-map, "ag-reprice-with-lowest-fare");
+}
+.icon-ag-reorder:before {
+    content: map-get($icons-map, "ag-reorder");
+}
+.icon-ag-reissue-new-loc:before {
+    content: map-get($icons-map, "ag-reissue-new-loc");
+}
+.icon-ag-refundable:before {
+    content: map-get($icons-map, "ag-refundable");
+}
+.icon-ag-radio-disabled:before {
+    content: map-get($icons-map, "ag-radio-disabled");
+}
+.icon-ag-radio-confirmed:before {
+    content: map-get($icons-map, "ag-radio-confirmed");
+}
+.icon-ag-radio-checked:before {
+    content: map-get($icons-map, "ag-radio-checked");
+}
+.icon-ag-quote:before {
+    content: map-get($icons-map, "ag-quote");
+}
+.icon-ag-profile:before {
+    content: map-get($icons-map, "ag-profile");
+}
+.icon-ag-private-fare:before {
+    content: map-get($icons-map, "ag-private-fare");
+}
+.icon-ag-priority-boarding:before {
+    content: map-get($icons-map, "ag-priority-boarding");
+}
+.icon-ag-price-restrictions:before {
+    content: map-get($icons-map, "ag-price-restrictions");
+}
+.icon-ag-pix:before {
+    content: map-get($icons-map, "ag-pix");
+}
+.icon-ag-photo:before {
+    content: map-get($icons-map, "ag-photo");
+}
+.icon-ag-pencil:before {
+    content: map-get($icons-map, "ag-pencil");
+}
+.icon-ag-payment:before {
+    content: map-get($icons-map, "ag-payment");
+}
+.icon-ag-payment-exit:before {
+    content: map-get($icons-map, "ag-payment-exit");
+}
+.icon-ag-payment-entry:before {
+    content: map-get($icons-map, "ag-payment-entry");
+}
+.icon-ag-payment-combo:before {
+    content: map-get($icons-map, "ag-payment-combo");
+}
+.icon-ag-passengers:before {
+    content: map-get($icons-map, "ag-passengers");
+}
+.icon-ag-panorama:before {
+    content: map-get($icons-map, "ag-panorama");
+}
+.icon-ag-offer-slice:before {
+    content: map-get($icons-map, "ag-offer-slice");
+}
+.icon-ag-notifications:before {
+    content: map-get($icons-map, "ag-notifications");
+}
+.icon-ag-no-seat:before {
+    content: map-get($icons-map, "ag-no-seat");
+}
+.icon-ag-no-refundable:before {
+    content: map-get($icons-map, "ag-no-refundable");
+}
+.icon-ag-no-priority-boarding:before {
+    content: map-get($icons-map, "ag-no-priority-boarding");
+}
+.icon-ag-no-miles-program:before {
+    content: map-get($icons-map, "ag-no-miles-program");
+}
+.icon-ag-no-changeable:before {
+    content: map-get($icons-map, "ag-no-changeable");
+}
+.icon-ag-no-booking:before {
+    content: map-get($icons-map, "ag-no-booking");
+}
+.icon-ag-no-baggage:before {
+    content: map-get($icons-map, "ag-no-baggage");
+}
+.icon-ag-no-agency:before {
+    content: map-get($icons-map, "ag-no-agency");
+}
+.icon-ag-multiply-credit-card:before {
+    content: map-get($icons-map, "ag-multiply-credit-card");
+}
+.icon-ag-money:before {
+    content: map-get($icons-map, "ag-money");
+}
+.icon-ag-money-two:before {
+    content: map-get($icons-map, "ag-money-two");
+}
+.icon-ag-mobile-device:before {
+    content: map-get($icons-map, "ag-mobile-device");
+}
+.icon-ag-miles-program:before {
+    content: map-get($icons-map, "ag-miles-program");
+}
+.icon-ag-menu:before {
+    content: map-get($icons-map, "ag-menu");
+}
+.icon-ag-markup:before {
+    content: map-get($icons-map, "ag-markup");
+}
+.icon-ag-mail:before {
+    content: map-get($icons-map, "ag-mail");
+}
+.icon-ag-logout:before {
+    content: map-get($icons-map, "ag-logout");
+}
+.icon-ag-lightning:before {
+    content: map-get($icons-map, "ag-lightning");
+}
+.icon-ag-info:before {
+    content: map-get($icons-map, "ag-info");
+}
+.icon-ag-image:before {
+    content: map-get($icons-map, "ag-image");
+}
+.icon-ag-home:before {
+    content: map-get($icons-map, "ag-home");
+}
+.icon-ag-hand-baggage:before {
+    content: map-get($icons-map, "ag-hand-baggage");
+}
+.icon-ag-galley:before {
+    content: map-get($icons-map, "ag-galley");
+}
+.icon-ag-from-to:before {
+    content: map-get($icons-map, "ag-from-to");
+}
+.icon-ag-frequent-flyer:before {
+    content: map-get($icons-map, "ag-frequent-flyer");
+}
+.icon-ag-flights:before {
+    content: map-get($icons-map, "ag-flights");
+}
+.icon-ag-filter:before {
+    content: map-get($icons-map, "ag-filter");
+}
+.icon-ag-eye:before {
+    content: map-get($icons-map, "ag-eye");
+}
+.icon-ag-eye-invisible:before {
+    content: map-get($icons-map, "ag-eye-invisible");
+}
+.icon-ag-external-link:before {
+    content: map-get($icons-map, "ag-external-link");
+}
+.icon-ag-exit:before {
+    content: map-get($icons-map, "ag-exit");
+}
+.icon-ag-enable:before {
+    content: map-get($icons-map, "ag-enable");
+}
+.icon-ag-edit-profile:before {
+    content: map-get($icons-map, "ag-edit-profile");
+}
+.icon-ag-duplicate:before {
+    content: map-get($icons-map, "ag-duplicate");
+}
+.icon-ag-drag:before {
+    content: map-get($icons-map, "ag-drag");
+}
+.icon-ag-dots:before {
+    content: map-get($icons-map, "ag-dots");
+}
+.icon-ag-documents-download:before {
+    content: map-get($icons-map, "ag-documents-download");
+}
+.icon-ag-doc-check:before {
+    content: map-get($icons-map, "ag-doc-check");
+}
+.icon-ag-disable:before {
+    content: map-get($icons-map, "ag-disable");
+}
+.icon-ag-desktop-device:before {
+    content: map-get($icons-map, "ag-desktop-device");
+}
+.icon-ag-departure:before {
+    content: map-get($icons-map, "ag-departure");
+}
+.icon-ag-credit-card:before {
+    content: map-get($icons-map, "ag-credit-card");
+}
+.icon-ag-credit-card-exit:before {
+    content: map-get($icons-map, "ag-credit-card-exit");
+}
+.icon-ag-credit-card-entry:before {
+    content: map-get($icons-map, "ag-credit-card-entry");
+}
+.icon-ag-counter-more:before {
+    content: map-get($icons-map, "ag-counter-more");
+}
+.icon-ag-counter-less:before {
+    content: map-get($icons-map, "ag-counter-less");
+}
+.icon-ag-copy:before {
+    content: map-get($icons-map, "ag-copy");
+}
+.icon-ag-connection:before {
+    content: map-get($icons-map, "ag-connection");
+}
+.icon-ag-company:before {
+    content: map-get($icons-map, "ag-company");
+}
+.icon-ag-commission:before {
+    content: map-get($icons-map, "ag-commission");
+}
+.icon-ag-close:before {
+    content: map-get($icons-map, "ag-close");
+}
+.icon-ag-close-two:before {
+    content: map-get($icons-map, "ag-close-two");
+}
+.icon-ag-close-circle:before {
+    content: map-get($icons-map, "ag-close-circle");
+}
+.icon-ag-checkbox-disabled:before {
+    content: map-get($icons-map, "ag-checkbox-disabled");
+}
+.icon-ag-checkbox-checked:before {
+    content: map-get($icons-map, "ag-checkbox-checked");
+}
+.icon-ag-check:before {
+    content: map-get($icons-map, "ag-check");
+}
+.icon-ag-changeable:before {
+    content: map-get($icons-map, "ag-changeable");
+}
+.icon-ag-change-password:before {
+    content: map-get($icons-map, "ag-change-password");
+}
+.icon-ag-calendar:before {
+    content: map-get($icons-map, "ag-calendar");
+}
+.icon-ag-calendar-two:before {
+    content: map-get($icons-map, "ag-calendar-two");
+}
+.icon-ag-cabin:before {
+    content: map-get($icons-map, "ag-cabin");
+}
+.icon-ag-branch:before {
+    content: map-get($icons-map, "ag-branch");
+}
+.icon-ag-bookings:before {
+    content: map-get($icons-map, "ag-bookings");
+}
+.icon-ag-baggage:before {
+    content: map-get($icons-map, "ag-baggage");
+}
+.icon-ag-baggage-32kg:before {
+    content: map-get($icons-map, "ag-baggage-32kg");
+}
+.icon-ag-baggage-23kg:before {
+    content: map-get($icons-map, "ag-baggage-23kg");
+}
+.icon-ag-arrow-up:before {
+    content: map-get($icons-map, "ag-arrow-up");
+}
+.icon-ag-arrow-right:before {
+    content: map-get($icons-map, "ag-arrow-right");
+}
+.icon-ag-arrow-left:before {
+    content: map-get($icons-map, "ag-arrow-left");
+}
+.icon-ag-arrow-down:before {
+    content: map-get($icons-map, "ag-arrow-down");
+}
+.icon-ag-arrival:before {
+    content: map-get($icons-map, "ag-arrival");
+}
+.icon-ag-airline-commissions:before {
+    content: map-get($icons-map, "ag-airline-commissions");
+}
+.icon-ag-agency:before {
+    content: map-get($icons-map, "ag-agency");
+}
+.icon-ag-agency-settings:before {
+    content: map-get($icons-map, "ag-agency-settings");
+}
+.icon-ag-add:before {
+    content: map-get($icons-map, "ag-add");
+}

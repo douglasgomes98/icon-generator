@@ -1,0 +1,7 @@
+{
+  "inputDir": "./icons",
+  "outputDir": "./build",
+  "fontTypes": ["eot", "woff", "woff2", "ttf"],
+  "normalize": true,
+  "assetTypes": ["html", "scss", "css"]
+}

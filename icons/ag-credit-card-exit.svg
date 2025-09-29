@@ -1,0 +1,7 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g id="icon">
+    <path id="Vector" fill-rule="evenodd" clip-rule="evenodd"
+      d="M20 4H4C2.89 4 2.01 4.89 2.01 6L2 18C2 19.11 2.89 20 4 20H13V18H4V12H20V13H22V6C22 4.89 21.11 4 20 4ZM20 8H4V6H20V8ZM18.975 22.075L17.7 20.8L19.55 18.95H15.05V17.125H19.55L17.7 15.275L18.975 14L23 18.05L18.975 22.075Z"
+      fill="#1C4467" />
+  </g>
+</svg>
